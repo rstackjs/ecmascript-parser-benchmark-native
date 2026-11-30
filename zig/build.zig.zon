@@ -5,8 +5,8 @@
     .fingerprint = 0xa1bd1b16d2a0c0b3,
     .dependencies = .{
         .yuku = .{
-            .url = "git+https://github.com/yuku-toolchain/yuku/#3c1d1ac0be2c21b1cc750cfeb6e1127c52e89e0c",
-            .hash = "yuku-0.27.0-m6ranntZEgBrjcOdOlcz0WICWk60x4iTbL0Dpe1DCgoM",
+            .url = "git+https://github.com/yuku-toolchain/yuku/?ref=v0.9.5#ccbd465f295e954e6ef8c6d1fec63063ac221f47",
+            .hash = "yuku-0.3.0-m6ranoFJEwB5hI3gDWHnMkWhs18-VBakNoUs_IyFlUDB",
         },
     },
     .paths = .{
