@@ -3,19 +3,19 @@
     text { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #848d97; dominant-baseline: central; font-variant-numeric: tabular-nums }
     .ratio { font-size: 12px; fill: #fff }
   </style>
-  <text x="64" y="11" text-anchor="end">Yuku</text>
-  <rect x="74" y="0" width="171" height="22" rx="4" fill="#FF6B35"/>
-  <text x="253" y="11">3.49 ms</text>
-  <text x="64" y="41" text-anchor="end">SWC Next</text>
-  <rect x="74" y="30" width="174" height="22" rx="4" fill="#2DBD85"/>
-  <text x="256" y="41">3.54 ms</text>
-  <text class="ratio" x="240" y="41" text-anchor="end">1.02×</text>
+  <text x="64" y="11" text-anchor="end">SWC Next</text>
+  <rect x="74" y="0" width="168" height="22" rx="4" fill="#2DBD85"/>
+  <text x="250" y="11">3.13 ms</text>
+  <text x="64" y="41" text-anchor="end">Yuku</text>
+  <rect x="74" y="30" width="188" height="22" rx="4" fill="#FF6B35"/>
+  <text x="270" y="41">3.50 ms</text>
+  <text class="ratio" x="254" y="41" text-anchor="end">1.12×</text>
   <text x="64" y="71" text-anchor="end">Oxc</text>
-  <rect x="74" y="60" width="211" height="22" rx="4" fill="#F72585"/>
-  <text x="293" y="71">4.32 ms</text>
-  <text class="ratio" x="277" y="71" text-anchor="end">1.24×</text>
+  <rect x="74" y="60" width="228" height="22" rx="4" fill="#F72585"/>
+  <text x="310" y="71">4.26 ms</text>
+  <text class="ratio" x="294" y="71" text-anchor="end">1.36×</text>
   <text x="64" y="101" text-anchor="end">SWC</text>
   <rect x="74" y="90" width="486" height="22" rx="4" fill="#4CC9F0"/>
-  <text x="568" y="101">9.93 ms</text>
-  <text class="ratio" x="552" y="101" text-anchor="end">2.85×</text>
+  <text x="568" y="101">9.07 ms</text>
+  <text class="ratio" x="552" y="101" text-anchor="end">2.90×</text>
 </svg>

@@ -4,18 +4,18 @@
     .ratio { font-size: 12px; fill: #fff }
   </style>
   <text x="64" y="11" text-anchor="end">SWC Next</text>
-  <rect x="74" y="0" width="164" height="22" rx="4" fill="#2DBD85"/>
-  <text x="246" y="11">10.23 ms</text>
+  <rect x="74" y="0" width="159" height="22" rx="4" fill="#2DBD85"/>
+  <text x="241" y="11">9.65 ms</text>
   <text x="64" y="41" text-anchor="end">Yuku</text>
-  <rect x="74" y="30" width="168" height="22" rx="4" fill="#FF6B35"/>
-  <text x="250" y="41">10.50 ms</text>
-  <text class="ratio" x="234" y="41" text-anchor="end">1.03×</text>
+  <rect x="74" y="30" width="173" height="22" rx="4" fill="#FF6B35"/>
+  <text x="255" y="41">10.48 ms</text>
+  <text class="ratio" x="239" y="41" text-anchor="end">1.09×</text>
   <text x="64" y="71" text-anchor="end">Oxc</text>
-  <rect x="74" y="60" width="212" height="22" rx="4" fill="#F72585"/>
-  <text x="294" y="71">13.20 ms</text>
-  <text class="ratio" x="278" y="71" text-anchor="end">1.29×</text>
+  <rect x="74" y="60" width="225" height="22" rx="4" fill="#F72585"/>
+  <text x="307" y="71">13.63 ms</text>
+  <text class="ratio" x="291" y="71" text-anchor="end">1.41×</text>
   <text x="64" y="101" text-anchor="end">SWC</text>
   <rect x="74" y="90" width="486" height="22" rx="4" fill="#4CC9F0"/>
-  <text x="568" y="101">30.33 ms</text>
-  <text class="ratio" x="552" y="101" text-anchor="end">2.97×</text>
+  <text x="568" y="101">29.43 ms</text>
+  <text class="ratio" x="552" y="101" text-anchor="end">3.05×</text>
 </svg>
