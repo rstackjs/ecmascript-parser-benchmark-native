@@ -49,10 +49,10 @@ The next-generation SWC JavaScript and TypeScript parser.
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| Yuku | 9.76 ms | 9.62 ms | 12.56 ms | 1.00× |
-| SWC Next | 9.78 ms | 9.06 ms | 11.40 ms | 1.00× |
-| Oxc | 12.42 ms | 12.16 ms | 16.21 ms | 1.27× |
-| SWC | 27.79 ms | 27.29 ms | 34.98 ms | 2.85× |
+| SWC Next | 9.71 ms | 9.55 ms | 10.73 ms | 1.00× |
+| Yuku | 10.54 ms | 10.17 ms | 13.52 ms | 1.08× |
+| Oxc | 15.91 ms | 15.12 ms | 17.44 ms | 1.64× |
+| SWC | 29.23 ms | 28.77 ms | 34.01 ms | 3.01× |
 
 ### [checker.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/checker.ts)
 
@@ -62,10 +62,10 @@ The next-generation SWC JavaScript and TypeScript parser.
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| SWC Next | 3.03 ms | 2.92 ms | 3.56 ms | 1.00× |
-| Yuku | 3.34 ms | 3.11 ms | 3.82 ms | 1.10× |
-| Oxc | 3.92 ms | 3.85 ms | 5.33 ms | 1.30× |
-| SWC | 8.66 ms | 8.47 ms | 10.68 ms | 2.86× |
+| SWC Next | 3.22 ms | 3.02 ms | 3.72 ms | 1.00× |
+| Yuku | 3.36 ms | 3.28 ms | 3.70 ms | 1.04× |
+| Oxc | 4.25 ms | 4.10 ms | 4.65 ms | 1.32× |
+| SWC | 9.20 ms | 8.96 ms | 15.01 ms | 2.86× |
 
 ### [lib.dom.d.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/lib.dom.d.ts)
 
@@ -75,10 +75,10 @@ The next-generation SWC JavaScript and TypeScript parser.
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| SWC Next | 0.95 ms | 0.90 ms | 1.32 ms | 1.00× |
-| Yuku | 1.15 ms | 1.11 ms | 1.21 ms | 1.21× |
-| Oxc | 1.36 ms | 1.26 ms | 1.78 ms | 1.44× |
-| SWC | 2.94 ms | 2.85 ms | 3.33 ms | 3.10× |
+| SWC Next | 1.01 ms | 0.97 ms | 1.46 ms | 1.00× |
+| Yuku | 1.20 ms | 1.18 ms | 1.36 ms | 1.19× |
+| Oxc | 1.93 ms | 1.61 ms | 3.63 ms | 1.92× |
+| SWC | 3.55 ms | 3.08 ms | 6.80 ms | 3.53× |
 
 ### [react.js](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/react.js)
 
@@ -88,10 +88,10 @@ The next-generation SWC JavaScript and TypeScript parser.
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| SWC Next | 0.05 ms | 0.04 ms | 0.06 ms | 1.00× |
-| Yuku | 0.05 ms | 0.05 ms | 0.07 ms | 1.12× |
-| Oxc | 0.06 ms | 0.06 ms | 0.11 ms | 1.26× |
-| SWC | 0.18 ms | 0.17 ms | 0.25 ms | 3.90× |
+| Yuku | 0.05 ms | 0.05 ms | 0.06 ms | 1.00× |
+| SWC Next | 0.06 ms | 0.05 ms | 0.29 ms | 1.11× |
+| Oxc | 0.07 ms | 0.07 ms | 0.18 ms | 1.35× |
+| SWC | 0.37 ms | 0.20 ms | 0.72 ms | 6.94× |
 
 ## Semantic
 
@@ -107,9 +107,9 @@ The benchmarks below measure parsing followed by this additional pass, which bui
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| SWC Next + Semantic | 21.00 ms | 19.85 ms | 23.40 ms | 1.00× |
-| Yuku + Semantic | 21.80 ms | 21.21 ms | 25.08 ms | 1.04× |
-| Oxc + Semantic | 27.06 ms | 26.44 ms | 35.16 ms | 1.29× |
+| SWC Next + Semantic | 20.87 ms | 20.56 ms | 21.75 ms | 1.00× |
+| Yuku + Semantic | 23.28 ms | 22.58 ms | 27.17 ms | 1.12× |
+| Oxc + Semantic | 31.36 ms | 30.32 ms | 33.79 ms | 1.50× |
 
 ### [checker.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/checker.ts)
 
@@ -117,9 +117,9 @@ The benchmarks below measure parsing followed by this additional pass, which bui
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| Yuku + Semantic | 7.89 ms | 7.61 ms | 8.72 ms | 1.00× |
-| SWC Next + Semantic | 8.44 ms | 8.00 ms | 11.66 ms | 1.07× |
-| Oxc + Semantic | 9.36 ms | 9.19 ms | 10.02 ms | 1.19× |
+| SWC Next + Semantic | 8.07 ms | 7.74 ms | 9.48 ms | 1.00× |
+| Yuku + Semantic | 8.35 ms | 8.13 ms | 9.46 ms | 1.03× |
+| Oxc + Semantic | 10.01 ms | 9.86 ms | 10.20 ms | 1.24× |
 
 ### [lib.dom.d.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/lib.dom.d.ts)
 
@@ -127,9 +127,9 @@ The benchmarks below measure parsing followed by this additional pass, which bui
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| Yuku + Semantic | 2.10 ms | 2.03 ms | 2.40 ms | 1.00× |
-| SWC Next + Semantic | 2.14 ms | 2.05 ms | 2.59 ms | 1.02× |
-| Oxc + Semantic | 2.59 ms | 2.37 ms | 3.38 ms | 1.23× |
+| Yuku + Semantic | 2.25 ms | 2.18 ms | 2.50 ms | 1.00× |
+| SWC Next + Semantic | 2.33 ms | 1.96 ms | 4.32 ms | 1.03× |
+| Oxc + Semantic | 2.96 ms | 2.65 ms | 4.88 ms | 1.31× |
 
 ### [react.js](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/react.js)
 
@@ -137,9 +137,9 @@ The benchmarks below measure parsing followed by this additional pass, which bui
 
 | Parser | Median | Min | p99 | Relative |
 |--------|--------|-----|-----|----------|
-| SWC Next + Semantic | 0.10 ms | 0.10 ms | 0.16 ms | 1.00× |
-| Yuku + Semantic | 0.11 ms | 0.10 ms | 0.19 ms | 1.01× |
-| Oxc + Semantic | 0.14 ms | 0.14 ms | 0.25 ms | 1.36× |
+| Yuku + Semantic | 0.11 ms | 0.11 ms | 0.21 ms | 1.00× |
+| SWC Next + Semantic | 0.14 ms | 0.11 ms | 0.34 ms | 1.25× |
+| Oxc + Semantic | 0.16 ms | 0.15 ms | 0.49 ms | 1.43× |
 
 ## Run Benchmarks
 

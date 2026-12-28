@@ -316,7 +316,7 @@ dependencies = [
  "icu_normalizer_data",
  "icu_properties",
  "icu_provider",
- "smallvec",
+ "smallvec 1.16.3",
  "zerovec",
 ]
 
@@ -375,7 +375,7 @@ dependencies = [
  "icu_provider",
  "icu_segmenter_data",
  "potential_utf",
- "smallvec",
+ "smallvec 1.16.3",
  "utf8_iter",
  "zerotrie",
  "zerovec",
@@ -394,7 +394,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de"
 dependencies = [
  "idna_adapter",
- "smallvec",
+ "smallvec 1.16.3",
  "utf8_iter",
 ]
 
@@ -432,9 +432,9 @@ dependencies = [
 
 [[package]]
 name = "itertools"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -551,9 +551,9 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "oxc_allocator"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a8cd84b91eac32875df49acbea713a22ea75e01d7d0697851268a91b1b1209e4"
+checksum = "71d44bca15bcef2af0fd86266363d10452eaf4b7256da1cb099fc19e88fb8682"
 dependencies = [
  "allocator-api2",
  "hashbrown 0.17.2",
@@ -563,9 +563,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "296d37ceb1536c228787c5370537304972b1e6b364af9dc60002d7400dda986e"
+checksum = "737e1b703f8a5c863cb9b70e2494413d5b99031a39313a432299097ffb08c813"
 dependencies = [
  "bitflags",
  "oxc_allocator",
@@ -581,9 +581,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast_macros"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c186c2c08c187562f0395b4c128ad6b0f530bf95736c182c033c7952090d6a87"
+checksum = "3a4609c34f86781612076cb4e711ad8f029958b654d87b6131778e27896327a7"
 dependencies = [
  "phf",
  "proc-macro2",
@@ -593,9 +593,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast_visit"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5fe673586ce03d72c5f1812285e0760c178c7467b1424227bab9b6d5eb6acbf"
+checksum = "9c902372369014b57c61f46d0c9777e501859ab6f25e8c0d08a0c79832312ffc"
 dependencies = [
  "oxc_allocator",
  "oxc_ast",
@@ -605,15 +605,15 @@ dependencies = [
 
 [[package]]
 name = "oxc_data_structures"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b8c0621cfcad8fd57171fb1f7406e354a79057a031aebebb7a4c4fbcb24cd268"
+checksum = "3382f2af301420db37d20591bef1d45c0966ff7511ab58572049ade93f9545f3"
 
 [[package]]
 name = "oxc_diagnostics"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f231ad8b3e02bbbf408ec79713a3a680fbf4e4656526b1d9725e0af495720f7"
+checksum = "8ba296a8b307d33b8274be039b75603da5e13fcd58122d55061b348f6cde0082"
 dependencies = [
  "bytecount",
  "cow-utils",
@@ -621,7 +621,7 @@ dependencies = [
  "memchr",
  "oxc_span",
  "percent-encoding",
- "smallvec",
+ "smallvec 2.0.0",
  "textwrap",
  "unicode-segmentation",
  "unicode-width",
@@ -629,9 +629,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_ecmascript"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c0379a5cb1c9313de2759ccfdde95cf84a46bd3db3833033df0f826763515f53"
+checksum = "b23e9859744dbab13257d55533b2efd8aabce41a0c8379d65fb31482488cb253"
 dependencies = [
  "itoa",
  "memchr",
@@ -648,9 +648,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_estree"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e4049cac2ae24b2a18b78dbbbee69b6051906283cf807f59b59530b42a29252"
+checksum = "a6e08c9ead8bcead342563ad016b35420d576183d100c94cce8c2818193528e0"
 
 [[package]]
 name = "oxc_index"
@@ -664,9 +664,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_parser"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a5cedfca2baea6833fca92d234d84dd151a46ab21aa21b815aa2518383a2e45e"
+checksum = "787b89d922b102c5dc84827befc3dd09b299994866deecf3ea8ba766b0af7d82"
 dependencies = [
  "bitflags",
  "cow-utils",
@@ -675,6 +675,7 @@ dependencies = [
  "num-traits",
  "oxc_allocator",
  "oxc_ast",
+ "oxc_ast_visit",
  "oxc_data_structures",
  "oxc_diagnostics",
  "oxc_ecmascript",
@@ -689,9 +690,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_regular_expression"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4df46f0c2326ce8dc3e31f762d6d07a0dedc237b4a3ce6707e6ce5e76b1fc11f"
+checksum = "d91eda007bfe4d92dc18e28b17a40f75c6db6eabfa53a0941411b9183f88ef44"
 dependencies = [
  "bitflags",
  "oxc_allocator",
@@ -707,14 +708,15 @@ dependencies = [
 
 [[package]]
 name = "oxc_semantic"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "192102a5094f187ce5d09a64aed3f06aa1349cf10e3f39a5242a277e815de18e"
+checksum = "d08aba04b78261565111687eb2dea562eea1c8a638afcb792439c45740f6895c"
 dependencies = [
  "itertools",
  "memchr",
  "oxc_allocator",
  "oxc_ast",
+ "oxc_ast_macros",
  "oxc_ast_visit",
  "oxc_data_structures",
  "oxc_diagnostics",
@@ -725,14 +727,14 @@ dependencies = [
  "oxc_syntax",
  "rustc-hash",
  "self_cell",
- "smallvec",
+ "smallvec 2.0.0",
 ]
 
 [[package]]
 name = "oxc_span"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d293f4835018e98795876e6e091185f4ec94cddbd7fa937f4b61603c0428a41"
+checksum = "58672552d6bedd08b63ba4170a6199b0554e34034159b2feb43b340aa84c6860"
 dependencies = [
  "oxc_allocator",
  "oxc_ast_macros",
@@ -741,9 +743,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_str"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "019126cb98cb61290b5737b5eb66f2a26fe9b8b0922a488da628c98fb376f735"
+checksum = "55681a071f719c132ef93548f30d20cfe14bc74bf0635ed6886b43a485fe80b5"
 dependencies = [
  "compact_str",
  "hashbrown 0.17.2",
@@ -755,12 +757,13 @@ dependencies = [
 
 [[package]]
 name = "oxc_syntax"
-version = "0.162.0"
+version = "0.165.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc2b63e812b2a79c11caec208ad3b8e73d70146b87c016f0f81b5c6b125f7296"
+checksum = "d31e6532295762ad14c7d8c658f8e34f34d1fa57fc8faa4ac2bbdbb8f09afa27"
 dependencies = [
  "bitflags",
  "cow-utils",
+ "memchr",
  "nonmax",
  "oxc_allocator",
  "oxc_ast_macros",
@@ -886,9 +889,9 @@ dependencies = [
 
 [[package]]
 name = "rustc-hash"
-version = "2.1.4"
+version = "2.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ca420ddf5554e546a707e0ecb8bd311d505ee00b40982a7064b8bdc48aa59336"
+checksum = "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf"
 
 [[package]]
 name = "rustversion"
@@ -967,8 +970,14 @@ name = "smallvec"
 version = "1.16.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5b3dc8af474f516a851ff4bd12db780f948b9250ad37211e4eec0bccea54e01b"
+
+[[package]]
+name = "smallvec"
+version = "2.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "67e30a71d94fb456138fe66a47afec4a944113e0ae911e6f58237c089ed39915"
 dependencies = [
- "serde",
+ "serde_core",
 ]
 
 [[package]]
@@ -1112,9 +1121,9 @@ dependencies = [
 
 [[package]]
 name = "swc_next_allocator"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3d525644b309a13975773bbba66e560812506ffa280beb8a217a5d227bb86723"
+checksum = "84bc76f6acc0cda4db3f4a3a81f411d78a3e111106dfe16674547b2b8e845bc7"
 dependencies = [
  "allocator-api2",
  "bumpalo",
@@ -1125,9 +1134,9 @@ dependencies = [
 
 [[package]]
 name = "swc_next_ast_macros"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12ce2e75fc328c0001a29497185a7739714f778a0326c9d3bf3c15c466c700e6"
+checksum = "304dbbcf4e8d94e791060b1911bdfc4c1f7fa5d4bdbe83a1660212a5f55ea80a"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1136,11 +1145,12 @@ dependencies = [
 
 [[package]]
 name = "swc_next_ecma_ast"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "326a7fbe7bf1eda540c5b2a3170eb84eff959b5a94317804db8a4f6915dba449"
+checksum = "2f5132f9e7f66fe777b82d5feb2d031b8a3d1c71eb12b7588e2154d7a2567d9d"
 dependencies = [
  "cow-utils",
+ "memchr",
  "num-bigint 0.5.1",
  "swc_next_allocator",
  "swc_next_ast_macros",
@@ -1149,9 +1159,9 @@ dependencies = [
 
 [[package]]
 name = "swc_next_ecma_parser"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "84e4805767b7069210f7a49f644cb306299d8f30599fb421c0cd56ec4bda5e64"
+checksum = "020c9308d6d1e01ae5412d0cb8b5cc2b49649ec8a4e11b807094078f0c6363c5"
 dependencies = [
  "bitflags",
  "indexmap",
@@ -1165,9 +1175,9 @@ dependencies = [
 
 [[package]]
 name = "swc_next_ecma_semantic"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee5f480ee78736d5d085e147f3940b033e7e8e7317f367b0d6bbb2db2696c546"
+checksum = "8d8ede7dd8274165ea21350cd60199087f2fa043784b42f4148b63bbd9b3cf9a"
 dependencies = [
  "bitflags",
  "chumsky",
@@ -1177,14 +1187,13 @@ dependencies = [
  "swc_next_allocator",
  "swc_next_ecma_ast",
  "unicode-id-start",
- "zmij_ecma",
 ]
 
 [[package]]
 name = "swc_next_simd"
-version = "0.11.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8de9d95fcba0d324dd9221fee1ed506d16b67d172d59f38515a5e9c07f3b6825"
+checksum = "7bc3ecf228f742be940481623c22644927f2f32b9d227c453dfd75f241af957a"
 
 [[package]]
 name = "swc_visit"
